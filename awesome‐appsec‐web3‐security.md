@@ -1,0 +1,1 @@
+Awesome AppSec, FinTech & Web3 Security is an open curated list and practical audit baseline built for security researchers, backend and blockchain engineers, and DevSecOps teams.
