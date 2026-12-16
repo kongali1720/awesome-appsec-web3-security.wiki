@@ -1,1 +1,15 @@
-Awesome AppSec, FinTech & Web3 Security is an open curated list and practical audit baseline built for security researchers, backend and blockchain engineers, and DevSecOps teams.
+<html>
+<body>
+<!--StartFragment--><p><span> &lt;div align="center"&gt;</span></p><p></p><h1><span>Awesome AppSec, FinTech &amp; Web3 Security</span></h1><h3><span>Security Knowledge Base by KONGALI1720</span></h3><p><strong><span>Secure Software · Trusted Supply Chain · Safer Web3</span></strong></p><p><span>&lt;/div&gt;</span></p><div><hr></div><h2><span>About This Knowledge Base</span></h2><p><span>Awesome AppSec, FinTech &amp; Web3 Security is an open curated list and practical audit baseline built for security researchers, backend and blockchain engineers, and DevSecOps teams.</span></p><p><span>This knowledge base provides security resources, tools, standards, engineering references, and practical audit guidance for modern software systems.</span></p><h2><span>Core Security Domains</span></h2><ul><li><p><strong><span>Application Security (AppSec)</span></strong><span> — Secure coding, API security, authentication, and authorization.</span></p></li><li><p><strong><span>FinTech &amp; Payment Security</span></strong><span> — Payment gateways, financial APIs, and transaction security.</span></p></li><li><p><strong><span>Web3 &amp; Smart Contract Security</span></strong><span> — Blockchain infrastructure, smart contract auditing, and decentralized applications.</span></p></li><li><p><strong><span>SBOM &amp; Supply Chain Security</span></strong><span> — Software Bill of Materials, dependency intelligence, and component integrity.</span></p></li><li><p><strong><span>Software Provenance</span></strong><span> — SLSA, artifact verification, and software supply chain trust.</span></p></li><li><p><strong><span>Vulnerability Management</span></strong><span> — Vulnerability discovery, assessment, remediation, and continuous monitoring.</span></p></li></ul><h2><span>Project Highlights</span></h2>
+Component | Description
+-- | --
+SBOM Engineering | SPDX and Syft-based SBOM generation
+SBOM Quality Intelligence | Metadata completeness and dependency analysis
+Policy Engine | Automated SBOM policy enforcement
+Supply Chain Security | Signed provenance and artifact verification
+Vulnerability Intelligence | OSV and Trivy integration
+CI/CD Security | Automated security validation workflows
+
+<h2><span>Documentation</span></h2><p><span>Explore the knowledge base through the Wiki pages and technical references.</span></p><ul><li><p><a href="https://github.com/kongali1720/awesome-appsec-web3-security"><span>Repository</span></a></p></li><li><p><a href="https://github.com/kongali1720/awesome-appsec-web3-security/blob/main/SECURITY.md"><span>Security Policy</span></a></p></li><li><p><a href="https://github.com/kongali1720/awesome-appsec-web3-security/blob/main/CONTRIBUTING.md"><span>Contributing Guide</span></a></p></li></ul><div><hr></div><p><span>&lt;div align="center"&gt;</span></p><p><strong><span>Maintained by KONGALI1720</span></strong></p><p><em><span>Building secure software. Strengthening digital trust.</span></em></p><p><span>&lt;/div&gt;</span></p><!--EndFragment-->
+</body>
+</html>
